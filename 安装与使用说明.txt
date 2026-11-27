@@ -4,7 +4,7 @@
 本插件直接基于 Antigravity App 原生 UI Extension (Sidecar SDK) 编写，
 不需要开内置浏览器、不需要装 Python、不需要装任何第三方依赖。
 
-仓库地址：https://github.com/songbo07126/thought-chain-monitor-plugin
+仓库地址：https://github.com/songbo07126/antigravity-thought-chain-monitor
 许可证：MIT
 
 

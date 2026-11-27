@@ -1,6 +1,8 @@
-# 思考链实时监控 · Thought Chain Monitor
+# Antigravity 思考链实时监控（反重力）· Thought Chain Monitor
 
-> Antigravity App 原生侧边栏插件 —— 实时展示主任务与后台子任务的**思考链（Thinking）**和**工具调用路径**，零额度消耗。
+> **反重力 Antigravity 插件** —— 原生侧边栏实时展示主任务与后台子任务的**思考链（Thinking）**和**工具调用路径**，零额度消耗。
+>
+> 关键词：Antigravity（反重力）、Gemini、思考链 / Thinking / Chain-of-Thought、工具调用（tool calls）、Sidecar 侧边栏插件。
 
 插件直接基于 Antigravity App 原生 UI Extension（Sidecar SDK）编写：不打开内置浏览器、不需要 Python、不依赖任何第三方 npm 包。
 
@@ -61,7 +63,7 @@
 ## 目录结构
 
 ```
-thought-chain-monitor-plugin/
+antigravity-thought-chain-monitor/
 ├─ 双击安装插件.bat            # 一键安装
 ├─ 双击卸载插件.bat            # 一键卸载
 ├─ install.cjs                 # 安装/卸载逻辑（Node）
