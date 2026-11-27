@@ -1,0 +1,49 @@
+反重力（Antigravity App）原生侧边栏插件 —— 思考链实时监控
+==============================================================
+
+本插件直接基于 Antigravity App 原生 UI Extension (Sidecar SDK) 编写，
+不需要开内置浏览器、不需要装 Python、不需要装任何第三方依赖。
+
+仓库地址：https://github.com/songbo07126/thought-chain-monitor-plugin
+许可证：MIT
+
+
+【安装步骤（只需 1 分钟）】
+1. 在仓库页面点 Code -> Download ZIP 下载并完整解压到任意文件夹
+   （或直接 git clone 本仓库）。
+2. 双击运行「双击安装插件.bat」：
+   - 它会自动把插件复制到：
+     %USERPROFILE%\.gemini\config\plugins\thought-chain-monitor
+   - 并自动在 %USERPROFILE%\.gemini\config\config.json 中启用该插件
+     （只增删 sidecars 下它自己那一项，不动你的其它设置；
+      如需回滚，改写前会先备份为 config.json.bak.<时间戳>）。
+3. 完全退出并重新打开 Antigravity App。
+
+
+【怎么打开面板（两种原生方式）】
+- 方式一（推荐）：在任意对话右上角点「⋮」菜单 -> 选择「扩展 / Extensions」->
+  「思考链实时监控」，面板会直接停靠在右侧边栏
+  （和你的「上下文与额度观察」并排）。
+- 方式二：在对话里输入 /thought-monitor，点击回复里的快捷胶囊即可唤出侧边栏。
+
+
+【它读的是什么】
+本地 brain 日志，存在哪个用哪个：
+  %USERPROFILE%\.gemini\antigravity\brain\<会话ID>\        （App）
+  %USERPROFILE%\.gemini\antigravity-ide\brain\<会话ID>\    （IDE）
+  %USERPROFILE%\.gemini\antigravity-cli\brain\<会话ID>\    （CLI）
+每个会话读 .system_generated\logs\transcript_full.jsonl
+（或分片的 chunks\transcript_full\*.jsonl）。
+
+
+【如何卸载】
+- 双击运行「双击卸载插件.bat」（删除插件目录并从 config.json 移除启用项），
+  然后重启 Antigravity App；
+- 或手动删除 %USERPROFILE%\.gemini\config\plugins\thought-chain-monitor
+  文件夹并重启 Antigravity 即可。
+
+
+【隐私说明】
+插件只读本地日志文件，代码里没有任何 HTTP 出站请求，对话内容和工具参数
+不会离开你的电脑。注意：面板会把本地会话原文（含工具参数、文件路径）显示
+在界面上，分享屏幕或截图时请自行留意。

@@ -1,0 +1,31 @@
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+
+# 日志与临时文件
+*.log
+*.tmp
+.TEST_HOME_OVERRIDE/
+test-home/
+
+# 打包产物（发布走 Releases，不入库）
+*.zip
+*.7z
+*.rar
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地敏感配置（万一以后加了带密钥的配置，别提交）
+.env
+.env.*
+config.local.json
+*.secret.json
+
+# 下载来源标记（Windows ADS 残留）
+*:Zone.Identifier

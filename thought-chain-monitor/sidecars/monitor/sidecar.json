@@ -1,0 +1,17 @@
+{
+  "command": "node",
+  "args": ["main.mjs"],
+  "restart_policy": "always",
+  "display_name": "思考链实时监控",
+  "description": "实时读取本地 brain 日志并在右侧边栏展示主任务与子任务的思考过程和工具调用",
+  "has_web_ui": true,
+  "ui_config": {
+    "views": [
+      {
+        "path": "/",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "title": "思考链实时监控"
+      }
+    ]
+  }
+}
