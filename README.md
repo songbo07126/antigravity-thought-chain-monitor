@@ -84,6 +84,10 @@ antigravity-thought-chain-monitor/
 - `brain` 目录只保留最近若干会话，插件最多列出 40 个、每个会话最多读最近 300 条 step。
 - 单条内容超过 4000 字符会折叠，工具参数超过 1500 字符会截断。
 
+## 反馈
+
+我平时不常登 GitHub，Issue 可能没法及时发现和回复，见谅。有问题欢迎先开个 Issue 留档，我看到后会尽量处理。
+
 ## License
 
 [MIT](LICENSE)
